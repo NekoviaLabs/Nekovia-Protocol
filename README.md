@@ -1,5 +1,7 @@
 # Nekovia Protocol
 
+<img src="assets/brand/nekovia-protocol.png" alt="Nekovia Protocol" width="180" />
+
 Модульная инженерная система для диагностики, тестирования и мониторинга цифровых интерфейсов.
 
 - **Nekovia Protocol Studio** — приложение для Windows.
